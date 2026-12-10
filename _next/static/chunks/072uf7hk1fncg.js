@@ -1,0 +1,62 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,92547,((__turbopack_context__) => {
+"use strict";
+
+/**
+ * @license lucide-react v0.562.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */ var __TURBOPACK__imported__module__475254__ = __turbopack_context__.i(475254);
+;
+const __iconNode = [
+    [
+        "circle",
+        {
+            cx: "6",
+            cy: "6",
+            r: "3",
+            key: "1lh9wr"
+        }
+    ],
+    [
+        "path",
+        {
+            d: "M8.12 8.12 12 12",
+            key: "1alkpv"
+        }
+    ],
+    [
+        "path",
+        {
+            d: "M20 4 8.12 15.88",
+            key: "xgtan2"
+        }
+    ],
+    [
+        "circle",
+        {
+            cx: "6",
+            cy: "18",
+            r: "3",
+            key: "fqmcym"
+        }
+    ],
+    [
+        "path",
+        {
+            d: "M14.8 14.8 20 20",
+            key: "ptml3r"
+        }
+    ]
+];
+const Scissors = (0, __TURBOPACK__imported__module__475254__["f"])("scissors", __iconNode);
+;
+__turbopack_context__.s([
+    "__iconNode",
+    0,
+    __iconNode,
+    "default",
+    0,
+    Scissors
+]);
+})]);

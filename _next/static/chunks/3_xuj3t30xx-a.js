@@ -1,0 +1,30 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,204022,((__turbopack_context__) => {
+"use strict";
+
+/**
+ * @license lucide-react v0.562.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */ var __TURBOPACK__imported__module__475254__ = __turbopack_context__.i(475254);
+;
+const __iconNode = [
+    [
+        "path",
+        {
+            d: "M9 13a1 1 0 0 0-1-1H5.061a1 1 0 0 1-.75-1.811l6.836-6.835a1.207 1.207 0 0 1 1.707 0l6.835 6.835a1 1 0 0 1-.75 1.811H16a1 1 0 0 0-1 1v6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z",
+            key: "lh0v7k"
+        }
+    ]
+];
+const ArrowBigUp = (0, __TURBOPACK__imported__module__475254__["f"])("arrow-big-up", __iconNode);
+;
+__turbopack_context__.s([
+    "__iconNode",
+    0,
+    __iconNode,
+    "default",
+    0,
+    ArrowBigUp
+]);
+})]);

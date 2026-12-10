@@ -1,0 +1,4 @@
+:HL["/umkm-copilot/_next/static/chunks/277w1bx1_eckj.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"WSV626opkQD9o-7DP27NO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,51 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,937380,((__turbopack_context__) => {
+"use strict";
+
+/**
+ * @license lucide-react v0.562.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */ var __TURBOPACK__imported__module__475254__ = __turbopack_context__.i(475254);
+;
+const __iconNode = [
+    [
+        "path",
+        {
+            d: "M3 3v16a2 2 0 0 0 2 2h16",
+            key: "c24i48"
+        }
+    ],
+    [
+        "path",
+        {
+            d: "M7 16h8",
+            key: "srdodz"
+        }
+    ],
+    [
+        "path",
+        {
+            d: "M7 11h12",
+            key: "127s9w"
+        }
+    ],
+    [
+        "path",
+        {
+            d: "M7 6h3",
+            key: "w9rmul"
+        }
+    ]
+];
+const ChartBar = (0, __TURBOPACK__imported__module__475254__["f"])("chart-bar", __iconNode);
+;
+__turbopack_context__.s([
+    "__iconNode",
+    0,
+    __iconNode,
+    "default",
+    0,
+    ChartBar
+]);
+})]);
