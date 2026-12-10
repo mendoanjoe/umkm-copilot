@@ -14,6 +14,8 @@ margin calculator. Ask about bookkeeping and you get a step-by-step guide and a 
 
 **Live demo:** https://mendoanjoe.github.io/umkm-copilot/ (static demo mode: pre-written OpenUI Lang answers for the example prompts)
 
+**Demo video (1:46):** https://mendoanjoe.github.io/umkm-copilot/demo.mp4
+
 ## How it works
 
 ```
@@ -47,7 +49,8 @@ npm run dev                  # http://localhost:3000
 Deploy with live AI on Vercel: `npx @openuidev/cli@latest deploy --prod` (or import the repo in Vercel and set one of the env vars).
 
 Static demo build (GitHub Pages, no server): `NEXT_PUBLIC_BASE_PATH=/umkm-copilot npm run build:static` → `out/`.
-The workflow in `.github/workflows/pages.yml` does this on every push to `main`.
+The workflow in `.github/workflows/pages.yml` does this on every push to `main`, and decodes the demo video
+(`media/demo.mp4.b64`) to `/demo.mp4` on the site.
 
 ## License
 
